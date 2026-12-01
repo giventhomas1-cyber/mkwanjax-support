@@ -1,15 +1,13 @@
 MkwanjaX Analytics Support Site
 
 Contents:
-- index.html — responsive app support page
-- privacy.html — app-specific privacy policy
-- terms.html — app-specific terms of use
+- index.html — support page for the full app
+- privacy.html — full-app privacy policy covering accounts, tipster content, support attachments, OneSignal, and mobile-money access
+- terms.html — full-app terms covering accounts, user content, paid analysis, and third-party selection codes
 
-All styling is inline; the pages have no external image, font, CSS, or JavaScript dependencies.
 Support URL: https://giventhomas1-cyber.github.io/mkwanjax-support/
 Privacy URL: https://giventhomas1-cyber.github.io/mkwanjax-support/privacy.html
 Terms URL: https://giventhomas1-cyber.github.io/mkwanjax-support/terms.html
 Support contact: info@pasuax.com
 
-The app shows public fixture and match-report information only. It does not
-include an analyst directory or user profile feature.
+Publish these files to the mkwanjax-support GitHub Pages site before using these URLs in App Store Connect. This local folder is not itself a deployed website repository.
