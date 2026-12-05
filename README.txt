@@ -8,6 +8,6 @@ Contents:
 Support URL: https://giventhomas1-cyber.github.io/mkwanjax-support/
 Privacy URL: https://giventhomas1-cyber.github.io/mkwanjax-support/privacy.html
 Terms URL: https://giventhomas1-cyber.github.io/mkwanjax-support/terms.html
-Support contact: info@pasuax.com
+Support contact: info@mkwanjax.com
 
 Publish these files to the mkwanjax-support GitHub Pages site before using these URLs in App Store Connect. This local folder is not itself a deployed website repository.
